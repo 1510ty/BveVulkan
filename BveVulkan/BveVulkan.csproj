@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{152A14FB-B94A-4415-B669-E9B33F05F386}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>BveVulkan</RootNamespace>
+    <AssemblyName>BveVulkan</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <LangVersion>15.0</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+  <!-- Shader source files -->
+  <None Include="**/*" />
+</ItemGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony, Version=2.3.3.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Lib.Harmony.2.3.3\lib\net48\0Harmony.dll</HintPath>
+    </Reference>
+    <Reference Include="BveEx.CoreExtensions, Version=2.0.50427.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\BveEx.CoreExtensions.2.0.8\lib\BveEx.CoreExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="BveEx.Diagnostics, Version=2.0.41222.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\BveEx.Diagnostics.2.0.0\lib\BveEx.Diagnostics.dll</HintPath>
+    </Reference>
+    <Reference Include="BveEx.PluginHost, Version=2.0.50204.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\BveEx.PluginHost.2.1.0\lib\BveEx.PluginHost.dll</HintPath>
+    </Reference>
+    <Reference Include="BveTypes, Version=2.1.51225.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\BveEx.PluginHost.2.1.0\lib\BveTypes.dll</HintPath>
+    </Reference>
+    <Reference Include="FastCaching, Version=2.0.41222.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\BveEx.PluginHost.2.1.0\lib\FastCaching.dll</HintPath>
+    </Reference>
+    <Reference Include="FastMember, Version=2.1.51225.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\BveEx.PluginHost.2.1.0\lib\FastMember.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=9.0.0.9, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.9.0.9\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.HashCode, Version=6.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.HashCode.6.0.0\lib\net462\Microsoft.Bcl.HashCode.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.DotNet.PlatformAbstractions, Version=3.1.6.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.DotNet.PlatformAbstractions.3.1.6\lib\net45\Microsoft.DotNet.PlatformAbstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyModel, Version=9.0.0.9, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyModel.9.0.9\lib\net462\Microsoft.Extensions.DependencyModel.dll</HintPath>
+    </Reference>
+    <Reference Include="ObjectiveHarmonyPatch, Version=1.2.50130.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\ObjectiveHarmonyPatch.1.2.0\lib\ObjectiveHarmonyPatch.dll</HintPath>
+    </Reference>
+    <Reference Include="Silk.NET.Core, Version=2.23.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Silk.NET.Core.2.23.0\lib\netstandard2.0\Silk.NET.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Silk.NET.GLFW, Version=2.23.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Silk.NET.GLFW.2.23.0\lib\netstandard2.0\Silk.NET.GLFW.dll</HintPath>
+    </Reference>
+    <Reference Include="Silk.NET.Input.Common, Version=2.23.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Silk.NET.Input.Common.2.23.0\lib\netstandard2.0\Silk.NET.Input.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Silk.NET.Input.Glfw, Version=2.23.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Silk.NET.Input.Glfw.2.23.0\lib\netstandard2.0\Silk.NET.Input.Glfw.dll</HintPath>
+    </Reference>
+    <Reference Include="Silk.NET.Input.Sdl, Version=2.23.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Silk.NET.Input.Sdl.2.23.0\lib\netstandard2.0\Silk.NET.Input.Sdl.dll</HintPath>
+    </Reference>
+    <Reference Include="Silk.NET.Maths, Version=2.23.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Silk.NET.Maths.2.23.0\lib\netstandard2.0\Silk.NET.Maths.dll</HintPath>
+    </Reference>
+    <Reference Include="Silk.NET.OpenAL, Version=2.23.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Silk.NET.OpenAL.2.23.0\lib\netstandard2.0\Silk.NET.OpenAL.dll</HintPath>
+    </Reference>
+    <Reference Include="Silk.NET.OpenGL, Version=2.23.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Silk.NET.OpenGL.2.23.0\lib\netstandard2.0\Silk.NET.OpenGL.dll</HintPath>
+    </Reference>
+    <Reference Include="Silk.NET.SDL, Version=2.23.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Silk.NET.SDL.2.23.0\lib\netstandard2.0\Silk.NET.SDL.dll</HintPath>
+    </Reference>
+    <Reference Include="Silk.NET.Vulkan, Version=2.23.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Silk.NET.Vulkan.2.23.0\lib\netstandard2.0\Silk.NET.Vulkan.dll</HintPath>
+    </Reference>
+    <Reference Include="Silk.NET.Vulkan.Extensions.KHR, Version=2.23.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Silk.NET.Vulkan.Extensions.KHR.2.23.0\lib\netstandard2.0\Silk.NET.Vulkan.Extensions.KHR.dll</HintPath>
+    </Reference>
+    <Reference Include="Silk.NET.Windowing.Common, Version=2.23.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Silk.NET.Windowing.Common.2.23.0\lib\netstandard2.0\Silk.NET.Windowing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Silk.NET.Windowing.Glfw, Version=2.23.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Silk.NET.Windowing.Glfw.2.23.0\lib\netstandard2.0\Silk.NET.Windowing.Glfw.dll</HintPath>
+    </Reference>
+    <Reference Include="Silk.NET.Windowing.Sdl, Version=2.23.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Silk.NET.Windowing.Sdl.2.23.0\lib\netstandard2.0\Silk.NET.Windowing.Sdl.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.6.1\lib\net462\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Pipelines, Version=9.0.0.9, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Pipelines.9.0.9\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.6.3\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.6.1\lib\net462\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime" />
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.1.2\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.RuntimeInformation, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.InteropServices.RuntimeInformation.4.0.0\lib\net45\System.Runtime.InteropServices.RuntimeInformation.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=9.0.0.9, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.9.0.9\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=9.0.0.9, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.9.0.9\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="TypeWrapping, Version=2.0.50314.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\BveEx.PluginHost.2.1.0\lib\TypeWrapping.dll</HintPath>
+    </Reference>
+    <Reference Include="Ultz.Bcl.Half, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Ultz.Bcl.Half.Fallback.1.0.0\lib\netstandard2.0\Ultz.Bcl.Half.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Diagnostics\D3D9TextureReader.cs" />
+    <Compile Include="Diagnostics\D3DTransformReader.cs" />
+    <Compile Include="Diagnostics\MeshApiInspector.cs" />
+    <Compile Include="Diagnostics\MeshDataExporter.cs" />
+    <Compile Include="Diagnostics\ModelCapture.cs" />
+    <Compile Include="Graphics\Commands\FrameResources.cs" />
+    <Compile Include="Graphics\Core\VulkanContext.cs" />
+    <Compile Include="Graphics\Core\VulkanSwapchain.cs" />
+    <Compile Include="Graphics\Pipeline\GraphicsPipeline.cs" />
+    <Compile Include="Graphics\Resources\DepthAttachment.cs" />
+    <Compile Include="Graphics\Resources\DrawCallAssetLoader.cs" />
+    <Compile Include="Graphics\Resources\GpuBuffer.cs" />
+    <Compile Include="Graphics\Resources\GpuImage.cs" />
+    <Compile Include="Graphics\Resources\MeshAssetLoader.cs" />
+    <Compile Include="Graphics\Resources\MeshBufferArena.cs" />
+    <Compile Include="Graphics\Resources\ModelRenderData.cs" />
+    <Compile Include="Graphics\Resources\SwapchainRenderTargets.cs" />
+    <Compile Include="Graphics\Resources\TextureCache.cs" />
+    <Compile Include="Graphics\Resources\TextureResource.cs" />
+    <Compile Include="Graphics\VulkanRenderer.cs" />
+    <Compile Include="Main.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    
+    <EmbeddedResource Include="Graphics\Shaders\model.vert.spv">
+  <LogicalName>BveVulkan.Graphics.Shaders.model.vert.spv</LogicalName>
+</EmbeddedResource>
+
+<EmbeddedResource Include="Graphics\Shaders\model.frag.spv">
+  <LogicalName>BveVulkan.Graphics.Shaders.model.frag.spv</LogicalName>
+</EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\Ultz.Native.GLFW.3.4.0\build\net461\Ultz.Native.GLFW.targets" Condition="Exists('..\packages\Ultz.Native.GLFW.3.4.0\build\net461\Ultz.Native.GLFW.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>このプロジェクトは、このコンピューター上にない NuGet パッケージを参照しています。それらのパッケージをダウンロードするには、[NuGet パッケージの復元] を使用します。詳細については、http://go.microsoft.com/fwlink/?LinkID=322105 を参照してください。見つからないファイルは {0} です。</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Ultz.Native.GLFW.3.4.0\build\net461\Ultz.Native.GLFW.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Ultz.Native.GLFW.3.4.0\build\net461\Ultz.Native.GLFW.targets'))" />
+    <Error Condition="!Exists('..\packages\Ultz.Native.SDL.2.32.10\build\net461\Ultz.Native.SDL.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Ultz.Native.SDL.2.32.10\build\net461\Ultz.Native.SDL.targets'))" />
+  </Target>
+  <Import Project="..\packages\Ultz.Native.SDL.2.32.10\build\net461\Ultz.Native.SDL.targets" Condition="Exists('..\packages\Ultz.Native.SDL.2.32.10\build\net461\Ultz.Native.SDL.targets')" />
+</Project>
