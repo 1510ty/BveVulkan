@@ -166,42 +166,12 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Diagnostics\D3D9TextureReader.cs" />
-    <Compile Include="Diagnostics\D3DTransformReader.cs" />
-    <Compile Include="Diagnostics\MeshApiInspector.cs" />
-    <Compile Include="Diagnostics\MeshDataExporter.cs" />
-    <Compile Include="Diagnostics\ModelCapture.cs" />
-    <Compile Include="Graphics\Commands\FrameResources.cs" />
-    <Compile Include="Graphics\Core\VulkanContext.cs" />
-    <Compile Include="Graphics\Core\VulkanSwapchain.cs" />
-    <Compile Include="Graphics\Pipeline\GraphicsPipeline.cs" />
-    <Compile Include="Graphics\Resources\DepthAttachment.cs" />
-    <Compile Include="Graphics\Resources\DrawCallAssetLoader.cs" />
-    <Compile Include="Graphics\Resources\GpuBuffer.cs" />
-    <Compile Include="Graphics\Resources\GpuImage.cs" />
-    <Compile Include="Graphics\Resources\MeshAssetLoader.cs" />
-    <Compile Include="Graphics\Resources\MeshBufferArena.cs" />
-    <Compile Include="Graphics\Resources\ModelRenderData.cs" />
-    <Compile Include="Graphics\Resources\SwapchainRenderTargets.cs" />
-    <Compile Include="Graphics\Resources\TextureCache.cs" />
-    <Compile Include="Graphics\Resources\TextureResource.cs" />
-    <Compile Include="Graphics\VulkanRenderer.cs" />
     <Compile Include="Main.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="app.config" />
     <None Include="packages.config" />
-  </ItemGroup>
-  <ItemGroup>
-    
-    <EmbeddedResource Include="Graphics\Shaders\model.vert.spv">
-  <LogicalName>BveVulkan.Graphics.Shaders.model.vert.spv</LogicalName>
-</EmbeddedResource>
-
-<EmbeddedResource Include="Graphics\Shaders\model.frag.spv">
-  <LogicalName>BveVulkan.Graphics.Shaders.model.frag.spv</LogicalName>
-</EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Import Project="..\packages\Ultz.Native.GLFW.3.4.0\build\net461\Ultz.Native.GLFW.targets" Condition="Exists('..\packages\Ultz.Native.GLFW.3.4.0\build\net461\Ultz.Native.GLFW.targets')" />
